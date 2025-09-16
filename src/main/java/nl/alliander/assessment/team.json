@@ -1,0 +1,63 @@
+
+    {
+      "artId": 101,
+      "id": 1,
+      "name": "Ajax Amsterdam",
+      "shortname": "Ajax"
+    },
+    {
+      "artId": 102,
+      "id": 2,
+      "name": "PSV Eindhoven",
+      "shortname": "PSV"
+    },
+    {
+      "artId": 103,
+      "id": 3,
+      "name": "Feyenoord Rotterdam",
+      "shortname": "Feyenoord"
+    },
+    {
+      "artId": 104,
+      "id": 4,
+      "name": "AZ Alkmaar",
+      "shortname": "AZ"
+    },
+    {
+      "artId": 105,
+      "id": 5,
+      "name": "FC Utrecht",
+      "shortname": "Utrecht"
+    },
+    {
+      "artId": 106,
+      "id": 6,
+      "name": "Vitesse Arnhem",
+      "shortname": "Vitesse"
+    },
+    {
+      "artId": 107,
+      "id": 7,
+      "name": "SC Heerenveen",
+      "shortname": "Heerenveen"
+    },
+    {
+      "artId": 108,
+      "id": 8,
+      "name": "FC Groningen",
+      "shortname": "Groningen"
+    },
+    {
+      "artId": 109,
+      "id": 9,
+      "name": "Sparta Rotterdam",
+      "shortname": "Sparta"
+    },
+    {
+      "artId": 110,
+      "id": 10,
+      "name": "Willem II Tilburg",
+      "shortname": "Willem II"
+    }
+  ]
+  

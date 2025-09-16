@@ -1,0 +1,20 @@
+---
+name: Dependency Review
+on:
+  # Removed on push to main because the action cannot run on main without adjustments https://github.com/actions/dependency-review-action/issues/456
+  # It also does not add much value to run it on main
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  dependency-review:
+    runs-on: [self-hosted, ubuntu-22]
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          submodules: 'true'
+      - name: Dependency Review
+        uses: alliander/ospo-dependency-review-action@main
+        with:
+          comment-summary-in-pr: true
+          warn-only: true

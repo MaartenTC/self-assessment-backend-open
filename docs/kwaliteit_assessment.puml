@@ -1,0 +1,73 @@
+@startuml
+class Team {
+art_id : int
+id : int
+name : string
+shortname : string
+}
+class Applicatie {
+applicationId : string
+afhankelijkheden
+naam : string
+type : ApplicatieType
+lifecycleFase : LifecycleFase
+systeemgrootte : int
+taal : Taal
+type : DeploymentType
+}
+class Assessment {
+datum : Date
+}
+
+class Meting {
+toelichting :string
+}
+class Correctie {
+commentaar : string
+}
+class Bevinding {
+bevindingTekst : string
+}
+
+class Norm {
+normId : string
+naam : string
+uitleg : string
+link : string
+}
+class Normenset {
+naam : string
+versie : string
+}
+class Subset {
+normen : List<Norm>
+}
+
+class View{
+List<Categorie>
+}
+class Categorie {
+naam : string
+}
+Enum AssessmentType {
+LIGHT
+MEDIUM
+HEAVY
+}
+
+Applicatie "1"--"0..*" Assessment
+Applicatie "0..*"--"1" Team
+Norm "0..*"--"1" AssessmentType
+Meting "0..*"--"1" Assessment
+Assessment "1"--"1" Subset
+Bevinding "1..*"--"1" Norm
+Norm "1..*"--"1..*" Normenset
+Subset -- Norm
+Norm -- View
+View -- Categorie
+Meting "1"--"0..1" Correctie
+Bevinding -- Risico
+
+Meting "0..*    "--"0..1" Bevinding
+
+@enduml

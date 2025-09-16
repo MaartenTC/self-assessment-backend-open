@@ -1,0 +1,57 @@
+@baseUrl = localhost:8080/
+
+// start assessment
+POST {{baseUrl}}assessment
+Content-Type: application/json
+
+{
+  "applicationId": "id1",
+  "name": "minecraft",
+  "type": "API_ONLY",
+  "lifecyclePhase": "PLANNED_OBSOLESCENCE",
+  "systemSize": 18,
+  "language": "JAVA",
+  "deploymentType": "ON_PREMISE"
+}
+
+###
+
+// getting normset
+GET {{baseUrl}}assessment/normset
+
+###
+
+// updating assessment
+PUT {{baseUrl}}assessment
+Content-Type: application/json
+
+{
+  "applicationId": "id1",
+  "measurements": [
+    {
+      "explanation": "we hebben heel goed gezocht en niks gevonden",
+      "finding": {
+        "normId": "N001",
+        "text": "Geen afwijkingen gevonden",
+        "risk": 0
+      },
+      "correction": {
+        "correctionComment": "het is toch eng",
+        "newRisk": 10
+      }
+    },
+    {
+      "explanation": "idk2",
+      "finding": {
+        "normId": "N001",
+        "text": "Kleine afwijkingen gevonden",
+        "risk": 20
+      }
+    }
+  ]
+}
+
+###
+
+// changing risk
+

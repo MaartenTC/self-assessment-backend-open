@@ -1,0 +1,22 @@
+@startuml
+!include  <C4/C4_Context.puml>
+!include  <C4/C4_Component.puml>
+
+System(Frontend, "Frontend", "Angular/Typescript")
+SystemDb(Applications, "ApplicationData", "Contains Alliander applications")
+SystemDb(Assessments, "AssessmentData", "Contains Assessments")
+System_Boundary(Backend, "Backend"){
+Component(Api, "Api")
+Component(Service, "Service")
+Component(Domain, "Domain")
+Component(Data, "Data")
+Component(Security, "Security")
+}
+Rel(Frontend, Api, "")
+Rel(Api, Service, "")
+Rel(Service, Domain, "")
+Rel(Service, Data, "")
+Rel(Data, Applications, "Perform database operations")
+Rel(Data, Assessments, "Perform database operations")
+Rel(Data, Security, "Authenticate")
+@enduml

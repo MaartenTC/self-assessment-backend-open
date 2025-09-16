@@ -1,0 +1,73 @@
+@startuml
+class Team {
+art_id : int
+id : int
+name : string
+shortname : string
+}
+class Application {
+applicationId : string
+dependencies
+name : string
+type : ApplicationType
+lifecyclePhase : LifecyclePhase
+systemSize : int
+language : ProgrammingLanguage
+type : DeploymentType
+}
+class Assessment {
+date : Date
+}
+
+class Measurement {
+explanation :string
+}
+class Correction {
+comment : string
+}
+class Finding {
+text : string
+}
+
+class Norm {
+normId : string
+name : string
+explanation : string
+link : string
+}
+class Normset {
+name : string
+version : string
+}
+class Subset {
+norms : List<Norm>
+}
+
+class View{
+List<Category>
+}
+class Category {
+name : string
+}
+Enum AssessmentType {
+LIGHT
+MEDIUM
+HEAVY
+}
+
+Application "1"--"0..*" Assessment
+Application "0..*"--"1" Team
+Assessment "0..*"--"1" AssessmentType
+Measurement "0..1"--"1" Assessment
+Assessment "1"--"1" Subset
+Finding "1..*"--"1" Norm
+Norm "1..*"--"1..*" Normset
+Subset -- Norm
+Norm -- View
+View -- Category
+Measurement "1"--"0..1" Correction
+Finding -- Risk
+
+Measurement "0..*"--"0..1" Finding
+
+@enduml

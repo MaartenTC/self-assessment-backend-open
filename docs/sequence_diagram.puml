@@ -1,0 +1,49 @@
+@startuml
+actor team
+actor frontend
+
+team -> frontend : start assessment with filled in form
+frontend -> Controller : start assessment(applicationForm)
+activate Controller
+Controller -> Service : startAssessment(applicationDTO)
+activate Service
+
+alt findAssessmentByApplicationId == null
+Service -> Assessment : CreateAssessment(Application)
+Service -> AssessmentData : saveAssessment(Assessment)
+AssessmentData --> Service : Assessment
+
+else findAssessmentByApplicationId != null
+Service -> AssessmentData : findAssessmentByApplicationId(applicationId)
+AssessmentData --> Service : Assessment
+end
+Service --> Controller : AssessmentDTO
+Controller --> frontend : AssessmentDTO
+frontend --> team : assessment
+deactivate Service
+deactivate Controller
+
+team --> frontend : select Assessment
+frontend -> Controller : getNormset
+activate Controller
+Controller -> Service : getNormset()
+activate Service
+Service -> NormData : getNormset
+NormData --> Service : Normset
+Service --> Controller : NormsetDTO
+Controller --> frontend : NormsetDTO
+frontend --> team : normset
+deactivate Service
+deactivate Controller
+
+team -> frontend : make analysis
+frontend -> Controller : updateAssessment(assessment)
+activate Controller
+Controller -> Service : updateAssessment(AssessmentDTO)
+activate Service
+Service -> Assessment : addMeasurements()
+Service -> AssessmentData : save(Assessment)
+
+database NormData #008000
+
+@enduml

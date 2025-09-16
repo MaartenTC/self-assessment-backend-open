@@ -1,0 +1,280 @@
+[
+  {
+    "applicationId" : "id1",
+    "name" : "Self-Assessment",
+    "type" : "FRONTEND_ONLY",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 10,
+    "language" : "JAVA"
+  },
+  {
+    "applicationId" : "id2",
+    "name" : "Data Processor",
+    "type" : "API_ONLY",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 20,
+    "language" : "PYTHON",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id3",
+    "name" : "Recommendation Engine",
+    "type" : "DATASCIENCE_ALGORITHM",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 15,
+    "language" : "R",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id4",
+    "name" : "Utility Library",
+    "type" : "LIBRARY",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 5,
+    "language" : "CSHARP",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id5",
+    "name" : "E-Commerce Platform",
+    "type" : "FULL_STACK",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 50,
+    "language" : "JAVASCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id6",
+    "name" : "Background Worker",
+    "type" : "BACKGROUND_SERVICE",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 8,
+    "language" : "GO",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id7",
+    "name" : "Data Pipeline",
+    "type" : "ETL",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 25,
+    "language" : "PYTHON",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id8",
+    "name" : "Customer Portal",
+    "type" : "FRONTEND_ONLY",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 30,
+    "language" : "TYPESCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id9",
+    "name" : "API Gateway",
+    "type" : "API_ONLY",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 12,
+    "language" : "JAVA",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id10",
+    "name" : "Fraud Detection",
+    "type" : "DATASCIENCE_ALGORITHM",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 18,
+    "language" : "PYTHON",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id11",
+    "name" : "Logging Library",
+    "type" : "LIBRARY",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 6,
+    "language" : "CPP",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id12",
+    "name" : "Social Media Platform",
+    "type" : "FULL_STACK",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 100,
+    "language" : "JAVASCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id13",
+    "name" : "Notification Service",
+    "type" : "BACKGROUND_SERVICE",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 10,
+    "language" : "GO",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id14",
+    "name" : "Data Warehouse ETL",
+    "type" : "ETL",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 40,
+    "language" : "SQL",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id15",
+    "name" : "Admin Dashboard",
+    "type" : "FRONTEND_ONLY",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 20,
+    "language" : "TYPESCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id16",
+    "name" : "Authentication API",
+    "type" : "API_ONLY",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 15,
+    "language" : "JAVA",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id17",
+    "name" : "Predictive Analytics",
+    "type" : "DATASCIENCE_ALGORITHM",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 22,
+    "language" : "PYTHON",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id18",
+    "name" : "Encryption Library",
+    "type" : "LIBRARY",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 7,
+    "language" : "CSHARP",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id19",
+    "name" : "Online Marketplace",
+    "type" : "FULL_STACK",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 80,
+    "language" : "KOTLIN",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id20",
+    "name" : "Task Scheduler",
+    "type" : "BACKGROUND_SERVICE",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 12,
+    "language" : "POWERSHELL",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id21",
+    "name" : "ETL for Analytics",
+    "type" : "ETL",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 35,
+    "language" : "MAGIK",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id22",
+    "name" : "User Interface",
+    "type" : "FRONTEND_ONLY",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 25,
+    "language" : "TYPESCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id23",
+    "name" : "Payment API",
+    "type" : "API_ONLY",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 18,
+    "language" : "JAVA",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id24",
+    "name" : "Machine Learning Model",
+    "type" : "DATASCIENCE_ALGORITHM",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 20,
+    "language" : "PYTHON",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id25",
+    "name" : "Compression Library",
+    "type" : "LIBRARY",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 9,
+    "language" : "CPP",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id26",
+    "name" : "Blog Platform",
+    "type" : "FULL_STACK",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 60,
+    "language" : "JAVASCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id27",
+    "name" : "Email Service",
+    "type" : "BACKGROUND_SERVICE",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 14,
+    "language" : "GO",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id28",
+    "name" : "ETL for Data Migration",
+    "type" : "ETL",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 45,
+    "language" : "SQL",
+    "deploymentType" : "ON_PREMISE"
+  },
+  {
+    "applicationId" : "id29",
+    "name" : "Mobile App Frontend",
+    "type" : "FRONTEND_ONLY",
+    "lifecyclePhase" : "PLANNED_OBSOLESCENCE",
+    "systemSize" : 28,
+    "language" : "TYPESCRIPT",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id30",
+    "name" : "Weather API",
+    "type" : "API_ONLY",
+    "lifecyclePhase" : "DEVELOPMENT",
+    "systemSize" : 16,
+    "language" : "JAVA",
+    "deploymentType" : "CLOUD"
+  },
+  {
+    "applicationId" : "id31",
+    "name" : "AI Chatbot",
+    "type" : "DATASCIENCE_ALGORITHM",
+    "lifecyclePhase" : "ACTIVE_MAINTENANCE",
+    "systemSize" : 30,
+    "language" : "PYTHON",
+    "deploymentType" : "CLOUD"
+  }
+]

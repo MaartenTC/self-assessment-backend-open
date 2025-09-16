@@ -1,0 +1,31 @@
+startuml
+!include  <C4/C4_Context.puml>
+
+LAYOUT_WITH_LEGEND()
+title Container Diagram for Self Assessment tool
+
+Person(Developer , "\n User")
+Person(Mission_Control, "Mission Control")
+
+System_Boundary(Application, "Application") {
+
+System(Backend, "Backend", "spring application")
+System(Frontend, "Frontend", "Angular/Typescript")
+System(Assessment_DataSource, "Datasource Accessor", "Accessor for completed assessments")
+SystemDb(Rules_Datasource, "Rules", "Contains Alliander software rulesets")
+SystemDb(Assessments, "Assessments", "Contains completed assessments")
+SystemDb(ApplicationData, "ApplicationData")
+
+
+Rel(Backend, Rules_Datasource, "Gets a ruleset to serve to the user")
+Rel(Frontend, Backend, "Interact with backend")
+Rel(Backend, Assessments, "Writes completed assessments")
+Rel(Backend, ApplicationData, "Gets the user's applications for them to analyse" )
+}
+Rel_R(Mission_Control, Assessment_DataSource, "Reads analysis data")
+Rel_R(Assessment_DataSource, Assessments, " " )
+Rel_R(Developer, Frontend, "Fill in application analysis")
+
+
+
+@enduml

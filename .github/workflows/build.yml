@@ -1,0 +1,22 @@
+on: pull_request
+
+jobs:
+  build:
+    runs-on: [ self-hosted, ubuntu-24 ]
+    env:
+      CLIENT_ID: ${{secrets.CLIENT_ID}}
+      GHUB_PAT: ${{secrets.GHUB_TOKEN}}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '23'
+      - name: verify
+        run: mvn -B verify
+      - name: build and analyse
+        run: mvn verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}

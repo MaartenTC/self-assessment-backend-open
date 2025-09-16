@@ -1,0 +1,378 @@
+{
+  "name": "normset1",
+  "version": "cooleversie",
+  "link": "alliander.com",
+  "norms": [
+    {
+      "normId": 1,
+      "name": "Veiligheidsprotocol",
+      "explanation": "Regels voor veiligheid op de werkvloer.",
+      "link": "https://voorbeeld.nl/veiligheidsprotocol",
+      "categories": [
+        "category1",
+        "category2",
+        "category3"
+      ],
+      "assessmentType": "MEDIUM",
+      "findings": [
+        {
+          "findingId": 1,
+          "normId": 1,
+          "text": "Geen afwijkingen gevonden",
+          "risk": 0
+        },
+        {
+          "findingId": 2,
+          "normId": 1,
+          "text": "Kleine afwijkingen gevonden",
+          "risk": 20
+        },
+        {
+          "findingId": 3,
+          "normId": 1,
+          "text": "Ernstige afwijkingen gevonden",
+          "risk": 70
+        },
+        {
+          "findingId": 4,
+          "normId": 1,
+          "text": "Onacceptabele afwijkingen gevonden",
+          "risk": 100
+        }
+      ]
+    },
+    {
+      "normId": 2,
+      "name": "Milieunorm",
+      "explanation": "Richtlijnen voor milieuvriendelijk produceren.",
+      "link": "https://voorbeeld.nl/milieunorm",
+      "categories": [
+        "category1",
+        "category4"
+      ],
+      "assessmentType": "HEAVY",
+      "findings": [
+        {
+          "findingId": 5,
+          "normId": 2,
+          "text": "Productieproces voldoet aan alle richtlijnen",
+          "risk": 0
+        },
+        {
+          "findingId": 6,
+          "normId": 2,
+          "text": "Lichte overschrijding van emissienormen",
+          "risk": 30
+        },
+        {
+          "findingId": 7,
+          "normId": 2,
+          "text": "Significante milieu-impact vastgesteld",
+          "risk": 60
+        },
+        {
+          "findingId": 8,
+          "normId": 2,
+          "text": "Onacceptabele vervuiling gedetecteerd",
+          "risk": 90
+        }
+      ]
+    },
+    {
+      "normId": 3,
+      "name": "Kwaliteitsstandaard",
+      "explanation": "Minimale kwaliteitsvereisten voor producten.",
+      "link": "https://voorbeeld.nl/kwaliteitsstandaard",
+      "categories": [
+        "category2",
+        "category5"
+      ],
+      "assessmentType": "LIGHT",
+      "findings": [
+        {
+          "findingId": 9,
+          "normId": 3,
+          "text": "Producten voldoen aan de standaard",
+          "risk": 0
+        },
+        {
+          "findingId": 10,
+          "normId": 3,
+          "text": "Kleine afwijkingen in productkwaliteit",
+          "risk": 15
+        },
+        {
+          "findingId": 11,
+          "normId": 3,
+          "text": "Meerdere kwaliteitsproblemen vastgesteld",
+          "risk": 50
+        },
+        {
+          "findingId": 12,
+          "normId": 3,
+          "text": "Producten voldoen niet aan de norm",
+          "risk": 80
+        }
+      ]
+    },
+    {
+      "normId": 4,
+      "name": "Arboregels",
+      "explanation": "Voorschriften voor een veilige werkomgeving.",
+      "link": "https://voorbeeld.nl/arboregels",
+      "categories": [
+        "category3",
+        "category6"
+      ],
+      "assessmentType": "MEDIUM",
+      "findings": [
+        {
+          "findingId": 13,
+          "normId": 4,
+          "text": "Werkomgeving voldoet aan alle voorschriften",
+          "risk": 0
+        },
+        {
+          "findingId": 14,
+          "normId": 4,
+          "text": "Kleine risico's voor werknemers vastgesteld",
+          "risk": 25
+        },
+        {
+          "findingId": 15,
+          "normId": 4,
+          "text": "Gevaarlijke situaties waargenomen",
+          "risk": 60
+        },
+        {
+          "findingId": 16,
+          "normId": 4,
+          "text": "Onveilige werkomstandigheden gedetecteerd",
+          "risk": 85
+        }
+      ]
+    },
+    {
+      "normId": 5,
+      "name": "Dataveiligheid",
+      "explanation": "Beleid voor bescherming van gevoelige data.",
+      "link": "https://voorbeeld.nl/dataveiligheid",
+      "categories": [
+        "category4",
+        "category7"
+      ],
+      "assessmentType": "HEAVY",
+      "findings": [
+        {
+          "findingId": 17,
+          "normId": 5,
+          "text": "Geen datalekken gedetecteerd",
+          "risk": 0
+        },
+        {
+          "findingId": 18,
+          "normId": 5,
+          "text": "Kleine kwetsbaarheden in beveiliging",
+          "risk": 20
+        },
+        {
+          "findingId": 19,
+          "normId": 5,
+          "text": "Significante beveiligingsrisico's vastgesteld",
+          "risk": 50
+        },
+        {
+          "findingId": 20,
+          "normId": 5,
+          "text": "Kritieke datalekken gedetecteerd",
+          "risk": 95
+        }
+      ]
+    },
+    {
+      "normId": 6,
+      "name": "Voedselveiligheid",
+      "explanation": "Eisen voor hygiëne en voedselproductie.",
+      "link": "https://voorbeeld.nl/voedselveiligheid",
+      "categories": [
+        "category5",
+        "category8"
+      ],
+      "assessmentType": "MEDIUM",
+      "findings": [
+        {
+          "findingId": 21,
+          "normId": 6,
+          "text": "Productie voldoet aan hygiënenormen",
+          "risk": 0
+        },
+        {
+          "findingId": 22,
+          "normId": 6,
+          "text": "Kleine afwijkingen in hygiëne vastgesteld",
+          "risk": 10
+        },
+        {
+          "findingId": 23,
+          "normId": 6,
+          "text": "Meerdere hygiëneproblemen waargenomen",
+          "risk": 40
+        },
+        {
+          "findingId": 24,
+          "normId": 6,
+          "text": "Onveilige voedselomstandigheden gedetecteerd",
+          "risk": 75
+        }
+      ]
+    },
+    {
+      "normId": 7,
+      "name": "Bouwvoorschriften",
+      "explanation": "Normen voor veilig en duurzaam bouwen.",
+      "link": "https://voorbeeld.nl/bouwvoorschriften",
+      "categories": [
+        "category6",
+        "category9"
+      ],
+      "assessmentType": "LIGHT",
+      "findings": [
+        {
+          "findingId": 25,
+          "normId": 7,
+          "text": "Constructie voldoet aan alle normen",
+          "risk": 0
+        },
+        {
+          "findingId": 26,
+          "normId": 7,
+          "text": "Kleine afwijkingen in bouwvoorschriften",
+          "risk": 15
+        },
+        {
+          "findingId": 27,
+          "normId": 7,
+          "text": "Structurele problemen vastgesteld",
+          "risk": 50
+        },
+        {
+          "findingId": 28,
+          "normId": 7,
+          "text": "Onveilige bouwconstructies gedetecteerd",
+          "risk": 90
+        }
+      ]
+    },
+    {
+      "normId": 8,
+      "name": "Energienorm",
+      "explanation": "Regels voor efficiënt energiegebruik.",
+      "link": "https://voorbeeld.nl/energienorm",
+      "categories": [
+        "category7",
+        "category10"
+      ],
+      "assessmentType": "HEAVY",
+      "findings": [
+        {
+          "findingId": 29,
+          "normId": 8,
+          "text": "Energiegebruik voldoet aan normen",
+          "risk": 0
+        },
+        {
+          "findingId": 30,
+          "normId": 8,
+          "text": "Lichte inefficiënties in energiegebruik",
+          "risk": 20
+        },
+        {
+          "findingId": 31,
+          "normId": 8,
+          "text": "Significante verspilling van energie",
+          "risk": 50
+        },
+        {
+          "findingId": 32,
+          "normId": 8,
+          "text": "Onacceptabele energieverspilling vastgesteld",
+          "risk": 85
+        }
+      ]
+    },
+    {
+      "normId": 9,
+      "name": "Brandveiligheid",
+      "explanation": "Maatregelen ter voorkoming van brandgevaar.",
+      "link": "https://voorbeeld.nl/brandveiligheid",
+      "categories": [
+        "category1",
+        "category1"
+      ],
+      "assessmentType": "MEDIUM",
+      "findings": [
+        {
+          "findingId": 33,
+          "normId": 9,
+          "text": "Geen brandrisico's gedetecteerd",
+          "risk": 0
+        },
+        {
+          "findingId": 34,
+          "normId": 9,
+          "text": "Kleine brandrisico's vastgesteld",
+          "risk": 25
+        },
+        {
+          "findingId": 35,
+          "normId": 9,
+          "text": "Meerdere brandgevaarlijke situaties",
+          "risk": 60
+        },
+        {
+          "findingId": 36,
+          "normId": 9,
+          "text": "Kritieke brandveiligheidsproblemen gedetecteerd",
+          "risk": 95
+        }
+      ]
+    },
+    {
+      "normId": 10,
+      "name": "Consumentenbescherming",
+      "explanation": "Regels ter bescherming van consumentenrechten.",
+      "link": "https://voorbeeld.nl/consumentenbescherming",
+      "categories": [
+        "category9",
+        "category12"
+      ],
+      "assessmentType": "LIGHT",
+      "findings": [
+        {
+          "findingId": 37,
+          "normId": 10,
+          "text": "Geen klachten van consumenten",
+          "risk": 0
+        },
+        {
+          "findingId": 38,
+          "normId": 10,
+          "text": "Enkele klachten over producten of diensten",
+          "risk": 20
+        },
+        {
+          "findingId": 39,
+          "normId": 10,
+          "text": "Significante klachten over consumentenrechten",
+          "risk": 50
+        },
+        {
+          "findingId": 40,
+          "normId": 10,
+          "text": "Ernstige schendingen van consumentenrechten",
+          "risk": 90
+        }
+      ]
+    }
+  ]
+}
