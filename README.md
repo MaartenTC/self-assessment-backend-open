@@ -16,11 +16,14 @@ geprogrammeerd tegen interfaces. De applicatie voldoet aan de softwarekwaliteits
 Control heeft gesteld.
 
 ## Gebruik
+### Environment Variables
 De applicatie gebruikt een environment variable genaamd GHUB_PAT, hierin moet een github token in zitten met repository read privileges
 
 Voor zo'n token, ga naar settings > developer settings > personal access tokens > fine-grained tokens > generate new token
 kies vervolgens een optie met read-access zoals public repositories of all repositories
 Zet deze token in de environment variables als GHUB_PAT
+### Normset
+Momenteel wordt een mock implementatie van de NormData gebruikt voor de proof of concept. Je kan deze interface zelf implementeren voor je eigen normset.
 
 ## Voor repo eigenaar
 In de secrets zit een GHUB_PAT om de tests mee te kunnen draaien, als deze verlopen is falen de tests en slaagt de build niet bij een pull request.
