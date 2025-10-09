@@ -29,7 +29,7 @@ Momenteel wordt een mock implementatie van de NormData gebruikt voor de proof of
 In de secrets zit een GHUB_PAT om de tests mee te kunnen draaien, als deze verlopen is falen de tests en slaagt de build niet bij een pull request.
 
 ## Frontend
-De frontend voor deze applicatie is beschikbaar op https://github.com/Alliander/self-assessment-frontend
+De frontend voor deze applicatie is beschikbaar op https://github.com/MaartenTC/self-assessment-frontend
 
 
 
